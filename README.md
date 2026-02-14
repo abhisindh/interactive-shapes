@@ -1,5 +1,9 @@
 # 3D Geometry Explorer
 
+![License](https://img.shields.io/badge/license-MIT-blue.svg)
+![Maintained](https://img.shields.io/badge/maintained-yes-green.svg)
+![Status](https://img.shields.io/badge/status-stable-success.svg)
+
 An interactive 3D visualization tool designed to help students explore and understand geometric solids. This project was developed to assist in teaching mathematics, specifically focusing on the properties of 3D shapes such as faces, vertices, and edges.
 
 ## Purpose
@@ -20,6 +24,11 @@ It was created during my career as a teacher to enhance student engagement and u
 - **Responsive Design**: accessible on various devices for classroom use.
 
 ## Technologies Used
+
+![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
+![Threejs](https://img.shields.io/badge/threejs-black?style=for-the-badge&logo=three.js&logoColor=white)
 
 - **HTML5/CSS3**: Core structure and styling.
 - **JavaScript (ES6+)**: Application logic.
