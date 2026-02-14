@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D Geometry Explorer</title>
+    <link rel="stylesheet" href="css/style.css">
+    
+    <!-- Three.js Import Map -->
+    <script type="importmap">
+        {
+            "imports": {
+                "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+                "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+            }
+        }
+    </script>
+</head>
+<body>
+    <div id="app-container">
+        <!-- Sidebar: Shape Selection & Educational Info -->
+        <aside id="sidebar">
+            <header>
+                <h1>Geometry Explorer</h1>
+                <p class="subtitle">Interactive 3D Solids</p>
+            </header>
+            
+            <section id="shape-menu">
+                <h2>Select a Shape</h2>
+                <div id="shape-list" class="shape-list">
+                    <!-- Populated by JS -->
+                </div>
+            </section>
+
+            <section id="educational-panel" class="hidden">
+                <h2 id="shape-name">Shape Name</h2>
+                <p id="shape-desc">Description goes here.</p>
+                
+                <div class="properties">
+                    <div class="prop-item">
+                        <span class="label">Faces</span>
+                        <span id="prop-faces" class="value">-</span>
+                    </div>
+                     <div class="prop-item">
+                        <span class="label">Edges</span>
+                        <span id="prop-edges" class="value">-</span>
+                    </div>
+                     <div class="prop-item">
+                        <span class="label">Vertices</span>
+                        <span id="prop-vertices" class="value">-</span>
+                    </div>
+                </div>
+
+                <div class="formula-box">
+                    <span class="label">Formula:</span>
+                    <code id="prop-formula">V = ...</code>
+                </div>
+
+                <div class="examples-box">
+                    <span class="label">Real World Examples:</span>
+                    <p id="prop-examples">-</p>
+                </div>
+
+                 <div id="curved-warning" class="warning-box hidden">
+                    <span class="icon">ℹ️</span>
+                    <p>This solid has curved surfaces. The concepts of "edges" and "vertices" apply differently than in polyhedra.</p>
+                </div>
+            </section>
+        </aside>
+
+        <!-- Main 3D Viewport -->
+        <main id="viewport">
+            <canvas id="gl-canvas"></canvas>
+            <div id="loading-overlay" class="hidden">Loading...</div>
+        </main>
+    </div>
+
+    <!-- Application Modules -->
+    <script type="module" src="js/main.js"></script>
+</body>
+</html>
